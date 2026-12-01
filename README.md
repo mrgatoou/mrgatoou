@@ -9,7 +9,7 @@
 
 ૮꒰ ˶• ༝ •˶꒱ა ♡
 
-  <img src="https://media.discordapp.net/attachments/1449490278921801979/1572648932679360643/Untitled26_20261118121855.png?ex=6aff22f3&is=6afdd173&hm=64c2e754fcdb6951450dd3625c2ccbdc90a979e8d9f9449f478784ab55b58f68&format=webp&quality=lossless&width=655&height=768" width="400"> ྀི ₊ 
+  <img src="https://media.discordapp.net/attachments/1449490278921801979/1572648932679360643/Untitled26_20261118121855.png?ex=6b0ef4f3&is=6b0da373&hm=4a12ad70ae6949e7e16be9f0f10ec26e173eda35f1e1a83889f9bff6ab87bce2&format=webp&quality=lossless&width=655&height=768" width="400"> ྀི ₊ 
  
 ![Image Alt](https://64.media.tumblr.com/3480778b67a30a15b6c33545a5892b09/20ecef37b3b03000-8c/s250x400/27498a29073a50509b8cdaba41b1f294a9f50cdf.gifv)
   
